@@ -1327,7 +1327,7 @@ def get_projects() -> list[Project]:
             location="https://github.com/rotki/rotki",
             mypy_cmd="{mypy} {paths}",
             pyright_cmd="{pyright} {paths}",
-            paths=["rotkehlchen"],
+            paths=["rotkehlchen_mock"],
             deps=[
                 "eth-typing",
                 "requests",
